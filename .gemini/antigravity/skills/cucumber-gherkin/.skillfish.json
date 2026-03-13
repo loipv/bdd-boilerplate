@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "cucumber-gherkin",
+  "owner": "el-feo",
+  "repo": "ai-context",
+  "path": "plugins/ruby-rails/skills/cucumber-gherkin",
+  "branch": "main",
+  "sha": "b1fde089c27550a6e3a985c3e8c84ddc6742840c",
+  "source": "manual"
+}

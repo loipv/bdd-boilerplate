@@ -1,0 +1,30 @@
+{
+  "name": "bdd-boilerplate",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "NODE_OPTIONS='--import tsx --no-warnings' cucumber-js",
+    "test:api": "NODE_OPTIONS='--import tsx --no-warnings' cucumber-js --tags '@api'",
+    "test:web": "NODE_OPTIONS='--import tsx --no-warnings' cucumber-js --tags '@web'",
+    "test:mock": "NODE_OPTIONS='--import tsx --no-warnings' cucumber-js --tags '@mock'",
+    "test:report": "NODE_OPTIONS='--import tsx --no-warnings' cucumber-js --format html:reports/report.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.7.0",
+    "@playwright/test": "^1.58.2",
+    "@types/nock": "^10.0.3",
+    "@types/node": "^25.4.0",
+    "axios": "^1.13.6",
+    "nock": "^14.0.11",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1"
+  }
+}
